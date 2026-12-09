@@ -124,7 +124,7 @@ jobs:
 
 ## Credits
 
-A plain fetch scrape costs 1 credit and a failed request costs 0. With `mode: "auto"` a page that needs JavaScript rendering costs more (3 credits with `js_render`, 8 with a full browser), and only the step that worked is billed. See [Credits](https://docs.spicrawl.com/credits).
+A plain fetch scrape costs 1 credit and a failed request costs 0. With `mode: "auto"` a page that needs JavaScript rendering costs 1 credit and a full browser 2, and only the step that worked is billed. See [Credits](https://docs.spicrawl.com/credits).
 
 Each run prints the credits it used. A rough monthly bill is `URLs x checks per day x 30` credits: 3 URLs every 6 hours is about 360, but 3 URLs every 15 minutes is about 8,600, far over the free 1,000.
 
