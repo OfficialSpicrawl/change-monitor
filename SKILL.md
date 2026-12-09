@@ -42,7 +42,7 @@ Pages are fetched with `cache: false`, so every check is fresh. Show the user th
 
 ## Cost
 
-A plain fetch scrape is 1 credit. The monitor uses `mode: "auto"`, which can escalate to JS rendering (3 credits) or a full browser (8) when a page needs it. Monthly cost is about URLs x checks per day x 30: 3 URLs every 6 hours is ~360 credits, every 15 minutes is ~8,600, far over the free 1,000. On the free plan keep the URL list short (a handful) and the interval long. Before starting `--every` or a cron job, tell the user the estimate.
+A plain fetch scrape is 1 credit. The monitor uses `mode: "auto"`, which can escalate to JS rendering (1 credit) or a full browser (2) when a page needs it. Monthly cost is about URLs x checks per day x 30: 3 URLs every 6 hours is ~360 credits, every 15 minutes is ~8,600, far over the free 1,000. On the free plan keep the URL list short (a handful) and the interval long. Before starting `--every` or a cron job, tell the user the estimate.
 
 ## Guardrails
 
